@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hello world, I'm Ember827
 
-<!--
-**Ember827/Ember827** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst · Lua
 
-Here are some ideas to get you started:
+> Hi there — DevOps engineer • Python & FastAPI • learning Greek • indie music
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** Dart, TypeScript & React, TypeScript & Node.js, TypeScript, React & Node.js, Python, Swift
+
+### These days
+
+- 📚 Learning SQL and Perl
+- 🧪 Exploring distributed systems
+- 🔨 Building a self-hosted dashboard
+
+### A few things about me
+
+- 🔭 Currently building a local-first app
+- 🎯 Interested in Python and type systems
+- ⚡ Enjoys skateboarding and comics
+- 🗣️ Speaks Hebrew
+
+### Away from the keyboard
+
+- Enjoys open source
+- A firm believer in good documentation
